@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our team | AppleTree</title>
+<meta name="description" content="AppleTree offers engineering and AI consultancy, recruitment consultancy through partner members, and procurement support for energy and industrial clients. Offices in the UK, Dubai and India.">
+<link rel="icon" type="image/png" href="assets/logo-emblem.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f5f7fa;--white:#fff;--ink:#0a1428;--text:#38445a;--muted:#6b7689;--line:#d7dde8;--grid:rgba(20,40,90,.07);--navy:#14285a;--blue:#2453c8;--gold:#d3a62b;--max:1240px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}[id]{scroll-margin-top:90px}
+body{font-family:Archivo,system-ui,sans-serif;color:var(--text);background:var(--paper);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:32px 32px}
+a{color:inherit;text-decoration:none}img,svg{display:block;max-width:100%}.w{max-width:var(--max);margin:0 auto;padding:0 28px}
+h1,h2,h3,h4{color:var(--ink);line-height:1.05;letter-spacing:-.025em;font-weight:800}
+.mono{font-family:"JetBrains Mono",monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+.tag{display:inline-flex;align-items:center;gap:10px}.tag::before{content:"";width:8px;height:8px;background:var(--gold)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;font-weight:700;font-size:15px;border:1.5px solid var(--navy);position:relative;transition:.25s;background:var(--white);color:var(--navy)}
+.btn svg{width:16px;height:16px;transition:transform .25s}.btn:hover svg{transform:translateX(4px)}
+.btn-p{background:var(--navy);color:#fff}.btn-p:hover{background:var(--blue);border-color:var(--blue)}.btn-o:hover{background:var(--navy);color:#fff}
+.btn::after{content:"";position:absolute;right:-6px;bottom:-6px;width:10px;height:10px;border-right:1.5px solid var(--gold);border-bottom:1.5px solid var(--gold)}
+header{position:sticky;top:0;z-index:50;background:rgba(245,247,250,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;gap:24px;height:72px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;font-size:21px;color:var(--ink);letter-spacing:-.02em}.brand img{height:42px}.brand b{color:var(--gold)}
+header nav{display:flex;gap:2px;margin-left:auto}header nav a{font-size:14px;font-weight:600;color:#4a5670;padding:8px 12px;position:relative}
+header nav a::after{content:"";position:absolute;left:12px;right:12px;bottom:2px;height:2px;background:var(--gold);transform:scaleX(0);transition:.25s;transform-origin:left}
+header nav a:hover::after,header nav a.on::after{transform:none}header nav a.on{color:var(--ink)}
+.hd .btn{padding:10px 16px;font-size:14px}
+.burger{display:none;width:44px;height:44px;border:1.5px solid var(--navy);background:#fff;flex-direction:column;gap:5px;align-items:center;justify-content:center;cursor:pointer;margin-left:auto}
+.burger span{width:18px;height:2px;background:var(--navy);transition:.25s}header.open .burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}header.open .burger span:nth-child(2){opacity:0}header.open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.hero{padding:70px 0 40px;position:relative}
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(40px,6vw,82px);font-weight:900;letter-spacing:-.045em;margin:22px 0}.hero h1 em{font-style:normal;color:var(--blue)}
+.hero p{font-size:18px;max-width:580px}.cta{display:flex;gap:16px;flex-wrap:wrap;margin-top:34px}
+.spec{display:grid;grid-template-columns:repeat(3,1fr);margin-top:46px;border:1px solid var(--line);background:var(--white)}
+.spec div{padding:16px 18px;border-right:1px solid var(--line)}.spec div:last-child{border:0}.spec b{display:block;font-size:22px;color:var(--ink);font-weight:800}
+.draw{position:relative;background:var(--white);border:1px solid var(--line);padding:22px}
+.draw::before,.draw::after{content:"";position:absolute;width:22px;height:22px;border:2px solid var(--gold)}.draw::before{top:-8px;left:-8px;border-right:0;border-bottom:0}.draw::after{bottom:-8px;right:-8px;border-left:0;border-top:0}
+.draw .cap{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:14px;padding-top:12px;border-top:1px dashed var(--line)}
+.sch .ln{fill:none;stroke:var(--navy);stroke-width:1.6}.sch .flow{fill:none;stroke:var(--gold);stroke-width:2.4;stroke-dasharray:6 10;animation:flow 2.2s linear infinite}@keyframes flow{to{stroke-dashoffset:-32}}
+.sch .ln2{stroke:var(--blue);animation-delay:.6s}.sch .ln3{stroke:var(--gold);stroke-width:2;animation-delay:1.2s}
+.sch .dim{stroke:#9aa6bd;stroke-width:1;stroke-dasharray:4 4;fill:none}.sch text{font-family:"JetBrains Mono",monospace;font-size:9px;fill:#6b7689;letter-spacing:.1em}
+.sch .node{fill:#fff;stroke:var(--navy);stroke-width:1.6}.sch .pulse{fill:var(--gold);animation:pulse 2s ease-in-out infinite}
+@keyframes draw{to{stroke-dashoffset:0}}@keyframes pulse{50%{opacity:.25}}
+.logo-strip{border-block:1px solid var(--line);background:var(--white);padding:22px 0;margin-top:50px}
+.logo-strip .w{display:flex;align-items:center;gap:20px;flex-wrap:wrap;justify-content:space-between}.logo-strip span.ph{font-family:"JetBrains Mono",monospace;font-size:12px;color:#9aa6bd;border:1px dashed #c6cfde;padding:10px 18px}
+.sec{padding:110px 0}.sh{display:grid;grid-template-columns:auto 1fr auto;gap:30px;align-items:end;margin-bottom:50px}
+.sh .no{font-family:"JetBrains Mono",monospace;font-size:13px;color:var(--gold);border:1.5px solid var(--gold);padding:6px 10px}
+.sh h2{font-size:clamp(32px,4.4vw,56px)}.sh p{max-width:360px;color:var(--muted);font-size:15px}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);background:var(--white)}
+.svc article{padding:38px 30px;border-right:1px solid var(--line);position:relative;transition:.3s}.svc article:last-child{border:0}
+.svc article:hover{background:var(--navy);color:#c3cde4}.svc article:hover h3{color:#fff}.svc article:hover .ic{border-color:var(--gold);color:var(--gold)}
+.svc .ic{width:56px;height:56px;border:1.5px solid var(--navy);display:grid;place-items:center;color:var(--navy);margin-bottom:28px;transition:.3s}.svc .ic svg{width:26px;height:26px}
+.svc h3{font-size:24px;margin:10px 0 12px}.svc ul{list-style:none;margin-top:20px;border-top:1px dashed var(--line);padding-top:14px}.svc li{font-family:"JetBrains Mono",monospace;font-size:12px;padding:4px 0}
+.svc li::before{content:"+ ";color:var(--gold)}.svc article:hover ul{border-color:rgba(255,255,255,.2)}
+.note{margin-top:16px;padding:14px 18px;border-left:3px solid var(--gold);background:var(--white);font-weight:600;color:var(--ink)}
+.cl{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.cl div{background:var(--white);border:1px solid var(--line);padding:30px;position:relative}
+.cl div::before{content:attr(data-n);position:absolute;top:-1px;right:-1px;background:var(--navy);color:#fff;font-family:"JetBrains Mono",monospace;font-size:11px;padding:4px 9px}
+.cl h3{font-size:22px;margin:10px 0}
+.why{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);background:var(--white)}
+.why div{padding:28px 30px;border-bottom:1px solid var(--line);border-right:1px solid var(--line);display:grid;grid-template-columns:60px 1fr;gap:12px}
+.why div:nth-child(2n){border-right:0}.why div:last-child{grid-column:span 2;border-bottom:0;border-right:0}
+.why b{font-family:"JetBrains Mono",monospace;color:var(--gold);font-size:15px}.why h3{font-size:20px;margin-bottom:4px}
+.offices{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.office{background:var(--white);border:1px solid var(--line);padding:28px;border-top:4px solid var(--navy)}
+.office .code{font-family:"JetBrains Mono",monospace;font-size:28px;font-weight:600;color:var(--blue)}.office h3{font-size:20px;margin:10px 0 4px}.office small{color:var(--gold);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:11px}
+.co{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:24px}.kv{background:var(--white);border:1px solid var(--line)}
+.kv div{display:flex;justify-content:space-between;gap:14px;padding:14px 22px;border-bottom:1px solid var(--line);font-size:14.5px}.kv div:last-child{border:0}.kv span{color:var(--muted)}.kv b{color:var(--ink);text-align:right}
+.ct{display:grid;grid-template-columns:1fr 1.1fr;gap:30px}.cbox{background:var(--navy);color:#c3cde4;padding:40px}.cbox h2{color:#fff;font-size:clamp(30px,3.6vw,44px);margin:14px 0}
+.crow{display:flex;gap:14px;align-items:center;padding:16px 0;border-top:1px solid rgba(255,255,255,.15)}.crow svg{width:22px;height:22px;color:var(--gold);flex:none}
+.crow small{display:block;font-family:"JetBrains Mono",monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#8d9bbd}.crow a{font-size:22px;font-weight:800;color:#fff}.crow b{color:#fff;font-weight:600}
+.map{border:1px solid var(--line);min-height:440px;background:#e6eaf1}.map iframe{width:100%;height:100%;min-height:440px;border:0;filter:grayscale(.6)}
+footer{background:var(--ink);color:#8d9bbd;padding:60px 0 28px;margin-top:80px}.ft{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+.ft img{height:100px;background:#fff;padding:8px;margin-bottom:14px}.ft h4{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.14em;color:var(--gold);margin-bottom:12px;font-weight:500}
+.ft a{display:block;color:#dfe5f2;padding:3px 0;font-size:14px}.ft a:hover{color:var(--gold)}.fb{margin-top:34px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:12.5px;font-family:"JetBrains Mono",monospace}
+.ph-hero{padding:80px 0 50px;border-bottom:1px solid var(--line)}.ph-hero h1{font-size:clamp(44px,6.5vw,88px);font-weight:900;letter-spacing:-.045em;margin-top:14px}.ph-hero p{max-width:620px;margin-top:14px;font-size:17px}
+.crumb{font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--muted)}.crumb a{color:var(--blue)}
+.inc{display:grid;grid-template-columns:.9fr 1.1fr;background:var(--white);border:1px solid var(--line)}
+.inc .l{background:repeating-linear-gradient(45deg,#eef2f8 0 10px,#f7f9fc 10px 20px);display:grid;place-items:center;padding:40px;border-right:1px solid var(--line)}
+.doc{width:250px;aspect-ratio:1/1.32;background:#fff;border:1.5px solid var(--navy);outline:1px solid var(--navy);outline-offset:-8px;padding:24px 16px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;color:var(--navy);box-shadow:12px 12px 0 rgba(20,40,90,.12)}
+.doc small{font-family:"JetBrains Mono",monospace;font-size:8.5px;letter-spacing:.2em;color:var(--blue)}.doc strong{font-size:14px;letter-spacing:.04em}.doc em{font-style:normal;font-size:22px;font-weight:900;color:var(--ink)}.doc i{font-style:normal;font-family:"JetBrains Mono",monospace;font-size:9.5px;color:var(--muted)}
+.seal{width:56px;height:56px;border-radius:50%;background:var(--gold);display:grid;place-items:center;color:#fff;box-shadow:0 0 0 5px #fff,0 0 0 6.5px var(--gold)}.seal svg{width:24px;height:24px}
+.inc .r{padding:40px}.inc h3{font-size:30px;margin:12px 0}.ok{display:inline-flex;align-items:center;gap:8px;margin-top:20px;font-family:"JetBrains Mono",monospace;font-size:12px;color:#137a3a;border:1.5px solid #137a3a;padding:5px 12px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:24px}.sc{background:var(--white);border:1px dashed #b9c4d8;padding:28px}
+.sc .ic{width:48px;height:48px;border:1.5px dashed var(--navy);display:grid;place-items:center;color:var(--navy);margin-bottom:18px}.sc .ic svg{width:22px;height:22px}.sc h4{font-size:19px;margin-bottom:8px}
+.sc .st{display:inline-block;margin-top:14px;font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.12em;color:var(--muted);border:1px solid var(--line);padding:3px 9px}
+.creds{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);background:var(--white);margin-top:24px}
+.cred{display:flex;gap:16px;align-items:center;padding:24px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);transition:.25s}.cred:hover{background:#f1f5ff}
+.cred:nth-child(3n){border-right:0}.cred:nth-child(n+4){border-bottom:0}
+.cb{flex:none;width:70px;height:70px;border:1.5px solid var(--navy);display:grid;place-items:center;font-family:"JetBrains Mono",monospace;font-weight:600;font-size:12px;color:var(--navy);position:relative}
+.cb::after{content:"";position:absolute;right:-5px;top:-5px;width:9px;height:9px;background:var(--gold)}.cred h4{font-size:16px}.cred p{font-size:13px;color:var(--muted);font-family:"JetBrains Mono",monospace}
+.tgrp{margin-top:20px}.tgrp+.tgrp{margin-top:60px}.tgrp>h3{font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);font-weight:500;margin-bottom:20px;display:flex;align-items:center;gap:14px}
+.tgrp>h3::after{content:"";flex:1;height:1px;background:var(--line)}
+.tm{display:grid;grid-template-columns:1fr 1fr;gap:24px}.tcard{display:grid;grid-template-columns:150px 1fr;background:var(--white);border:1px solid var(--line);transition:.3s}
+.tcard:hover{border-color:var(--navy);box-shadow:10px 10px 0 rgba(20,40,90,.08)}
+.tcard .pic{background:var(--navy);display:grid;place-items:center;font-size:42px;font-weight:900;color:var(--gold);position:relative;min-height:190px}
+.tcard .pic::after{content:"PHOTO TBC";position:absolute;bottom:8px;left:0;right:0;text-align:center;font-family:"JetBrains Mono",monospace;font-size:9px;letter-spacing:.14em;color:#8d9bbd}
+.tcard .bd{padding:24px}.tcard h4{font-size:21px}.tcard .role{font-family:"JetBrains Mono",monospace;font-size:11.5px;color:var(--blue);margin:6px 0 10px;letter-spacing:.04em}.tcard p{font-size:14.5px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.chips span{font-family:"JetBrains Mono",monospace;font-size:11px;border:1px solid var(--line);padding:3px 8px}
+.lnk{display:inline-flex;gap:8px;align-items:center;margin-top:12px;font-weight:700;color:var(--navy);font-size:14px}.lnk svg{width:16px;height:16px}.lnk:hover{color:var(--blue)}
+.fnote{margin-top:24px;font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--muted)}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.sch .ln{stroke-dashoffset:0}}
+@media(max-width:1080px){header nav,.hd>.btn{display:none}.burger{display:flex}header.open nav{display:flex;flex-direction:column;position:absolute;left:0;right:0;top:72px;background:#fff;border-bottom:1px solid var(--line);padding:10px 28px 18px}header.open nav a{padding:12px 0;font-size:16px}
+.hero .w,.ct,.co,.inc{grid-template-columns:1fr}.svc,.cl,.offices,.g3{grid-template-columns:1fr}.svc article{border-right:0;border-bottom:1px solid var(--line)}.creds{grid-template-columns:1fr 1fr}.cred{border-right:1px solid var(--line)!important;border-bottom:1px solid var(--line)!important}.tm{grid-template-columns:1fr}.sh{grid-template-columns:1fr;gap:12px}.inc .l{border-right:0;border-bottom:1px solid var(--line)}}
+@media(max-width:640px){.w{padding:0 18px}.sec{padding:72px 0}.why{grid-template-columns:1fr}.why div{border-right:0!important}.why div:last-child{grid-column:auto}.creds{grid-template-columns:1fr}.tcard{grid-template-columns:1fr}.tcard .pic{min-height:150px}.spec{grid-template-columns:1fr}.spec div{border-right:0;border-bottom:1px solid var(--line)}.cbox{padding:28px}.inc .r{padding:26px}}
+</style>
+</head>
+<body>
+<header><div class="w hd">
+<a href="index.html" class="brand"><img src="assets/logo-emblem.png" alt="" width="44" height="42"><span>Apple<b>Tree</b></span></a>
+<nav aria-label="Main"><a href="index.html#services">Services</a><a href="index.html#clients">Clients</a><a href="index.html#why">Why Us</a><a href="index.html#offices">Offices</a><a href="certificates.html">Certificates</a><a href="team.html" class="on" aria-current="page">Team</a><a href="index.html#contact">Contact</a></nav>
+<a href="index.html#contact" class="btn btn-p">Get in touch</a><button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button></div></header>
+<section class="ph-hero"><div class="w"><div class="crumb"><a href="index.html">HOME</a> / TEAM</div><h1>Our team.</h1><p>Our core team and extended domain experts who support our clients.</p></div></section>
+<section class="sec" style="padding-top:60px"><div class="w"><div class="tgrp"><h3>Core team</h3><div class="tm"><article class="tcard rv"><div class="pic">AM</div><div class="bd"><h4>Ashim Mishra</h4><p class="role">Founder and Project Management Lead</p><p>Founder of AppleTree and a lifetime member of the Project Management Institute (PMI), leading project delivery for our clients.</p><div class="chips"><span>Founder</span><span>PMI Lifetime Member</span><span>Project management</span></div></div></article><article class="tcard rv"><div class="pic">R</div><div class="bd"><h4>Ramveer</h4><p class="role">Director and Partner, Procurement</p><p>Joining AppleTree as second Director and partner, leading procurement and the expansion of his business activities into the UK.</p><div class="chips"><span>Leadership</span><span>Procurement</span><span>Partnerships</span></div></div></article></div></div>
+<div class="tgrp"><h3>Extended team: domain experts</h3><div class="tm"><article class="tcard rv"><div class="pic">GC</div><div class="bd"><h4>Gourav Chourasia</h4><p class="role">Domain Expert, Recruitment</p><p>Part of our extended team of domain experts, supporting recruitment. Founder of Solire Consulting Group and an IIM Kozhikode alumnus.</p><div class="chips"><span>Domain expert</span><span>Recruitment</span><span>IIM-K</span></div><a class="lnk" href="https://www.linkedin.com/in/gourav-chourasia/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg> LinkedIn</a></div></article><article class="tcard rv"><div class="pic">HS</div><div class="bd"><h4>Hemant Sawant</h4><p class="role">Domain Expert, AI and Technology</p><p>Part of our extended team of domain experts. Co-founder and CEO of Upquarx Technology, with 25+ years in technology leadership and programme delivery.</p><div class="chips"><span>Domain expert</span><span>AI</span><span>PRINCE2</span></div><a class="lnk" href="https://www.linkedin.com/in/sawanthemant/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg> LinkedIn</a></div></article></div></div><p class="fnote">Photos to be added.</p></div></section><footer><div class="w"><div class="ft">
+<div><img src="assets/logo-full.png" alt="AppleTree Engineering and Consulting"><p>Engineering, AI, recruitment and procurement consultancy.</p></div>
+<div><h4>SITE</h4><a href="index.html#services">Services</a><a href="certificates.html">Certificates</a><a href="team.html">Team</a><a href="index.html#contact">Contact</a></div>
+<div><h4>OFFICES</h4><span>UK &middot; Dubai &middot; India</span><a href="tel:+441908983224" style="margin-top:8px">01908 983 224</a></div></div>
+<div class="fb"><span>&copy; 2026 AppleTree. Registered in England and Wales, company no. 17577242.</span><span>3 Cochran Close, Crownhill, Milton Keynes, England, MK8 0AJ</span></div></div></footer>
+<script>
+(function(){var h=document.querySelector('header'),b=document.getElementById('burger');if(b)b.addEventListener('click',function(){h.classList.toggle('open');b.setAttribute('aria-expanded',h.classList.contains('open'))});
+document.querySelectorAll('header nav a').forEach(function(a){a.addEventListener('click',function(){h.classList.remove('open')})});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
+document.querySelectorAll('.rv').forEach(function(el,i){el.style.transitionDelay=(i%4)*80+'ms';io.observe(el)});
+document.querySelectorAll('[data-tabs]').forEach(function(t){var bs=t.querySelectorAll('[data-tab]'),ps=t.querySelectorAll('[data-panel]');bs.forEach(function(x){x.addEventListener('click',function(){bs.forEach(function(y){y.classList.toggle('on',y===x);y.setAttribute('aria-selected',y===x)});ps.forEach(function(p){p.hidden=p.dataset.panel!==x.dataset.tab})})})});
+var s=document.querySelector('.scrolled-watch');if(s)addEventListener('scroll',function(){s.classList.toggle('scrolled',scrollY>30)},{passive:true});})();
+</script></body></html>

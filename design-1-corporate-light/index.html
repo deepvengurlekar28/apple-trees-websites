@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AppleTree | Engineering, AI, Recruitment and Procurement Consultancy</title>
+<meta name="description" content="AppleTree offers engineering and AI consultancy, recruitment consultancy through partner members, and procurement support for energy and industrial clients. Head office in Milton Keynes, England, with a branch office in Dubai.">
+<link rel="icon" type="image/png" href="assets/logo-emblem.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0b1220;--text:#3a4556;--muted:#6b7686;--bg:#ffffff;--soft:#f3f5f9;--line:#e3e7ee;--navy:#14285a;--navy2:#1f3a80;--gold:#d3a62b;--gold-soft:#fbf3dc;--r:6px;--max:1200px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}[id]{scroll-margin-top:100px}
+body{font-family:Manrope,system-ui,sans-serif;color:var(--text);background:var(--bg);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}img,svg{display:block;max-width:100%}
+.w{max-width:var(--max);margin:0 auto;padding:0 28px}
+h1,h2,h3,h4{color:var(--ink);line-height:1.15;letter-spacing:-.02em}
+.kick{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--navy2);margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:var(--r);font-weight:700;font-size:15px;border:2px solid var(--navy);transition:.2s}
+.btn svg{width:16px;height:16px}.btn-p{background:var(--navy);color:#fff}.btn-p:hover{background:var(--navy2);border-color:var(--navy2)}
+.btn-o{color:var(--navy)}.btn-o:hover{background:var(--navy);color:#fff}
+.util{background:var(--navy);color:#c9d3ea;font-size:13px}.util .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:9px;padding-bottom:9px}.util a{color:#fff;font-weight:700}
+header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:14px;padding-bottom:14px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:22px;color:var(--ink)}.brand img{height:46px}.brand b{color:var(--gold)}
+nav{display:flex;gap:6px;align-items:center}nav a{font-size:14.5px;font-weight:600;color:#4a5566;padding:8px 12px;border-radius:var(--r)}nav a:hover,nav a.active{color:var(--navy);background:var(--soft)}
+.burger{display:none;background:none;border:0;width:40px;height:40px;cursor:pointer}
+.hero{background:linear-gradient(180deg,var(--soft),#fff);padding:80px 0 90px;border-bottom:1px solid var(--line)}
+.hero .w{display:grid;grid-template-columns:1.25fr .75fr;gap:60px;align-items:center}
+.hero h1{font-size:clamp(38px,5.2vw,64px);font-weight:800;letter-spacing:-.035em;margin-bottom:20px}.hero h1 span{color:var(--navy2)}
+.hero p{font-size:18px;max-width:600px}.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.idcard{background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 30px 60px -40px rgba(11,18,32,.35);overflow:hidden}
+.idcard .lg{padding:26px;display:flex;justify-content:center;border-bottom:1px solid var(--line)}.idcard .lg img{height:170px}
+.idcard dl div{display:flex;justify-content:space-between;gap:12px;padding:13px 22px;border-bottom:1px solid var(--line);font-size:14px}.idcard dl div:last-child{border:0}
+.idcard dt{color:var(--muted)}.idcard dd{font-weight:700;color:var(--ink);text-align:right}
+.logos{padding:34px 0;border-bottom:1px solid var(--line)}.logos .w{display:flex;align-items:center;gap:28px;flex-wrap:wrap;justify-content:space-between}
+.logos p{font-size:13px;font-weight:700;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}.logos .row{display:flex;gap:14px;flex-wrap:wrap}
+.logos span{border:1px dashed #cfd6e2;border-radius:var(--r);padding:12px 22px;color:#9aa4b4;font-weight:700;font-size:13px}
+.sec{padding:96px 0}.sec.alt{background:var(--soft)}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:46px}.sh h2{font-size:clamp(30px,3.6vw,44px);font-weight:800}.sh p{color:var(--muted)}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.svc article{padding:36px 30px;border-right:1px solid var(--line);transition:.3s;position:relative}.svc article:last-child{border-right:0}
+.svc article:hover{background:var(--navy);color:#c9d3ea}.svc article:hover h3{color:#fff}.svc article:hover .ic{background:rgba(255,255,255,.1);color:var(--gold)}
+.svc .no{position:absolute;top:26px;right:28px;font-weight:800;color:#d6dbe5;font-size:28px}
+.ic{width:54px;height:54px;border-radius:12px;background:var(--gold-soft);color:var(--navy);display:grid;place-items:center;margin-bottom:22px;transition:.3s}.ic svg{width:26px;height:26px}
+.svc h3{font-size:22px;margin-bottom:10px}.svc p{font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}.tags span{font-size:12px;font-weight:700;border:1px solid var(--line);border-radius:4px;padding:4px 9px}
+.svc article:hover .tags span{border-color:rgba(255,255,255,.2)}
+.sector{margin-top:18px;display:flex;align-items:center;gap:14px;background:var(--gold-soft);border-radius:10px;padding:16px 20px;font-weight:600;color:var(--ink)}
+.cols3{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}.cols3 div{border-top:3px solid var(--navy);padding-top:20px}
+.cols3 small{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}.cols3 h3{font-size:21px;margin:8px 0}
+.why{display:grid;grid-template-columns:repeat(2,1fr);gap:0 50px}.why>div{display:grid;grid-template-columns:56px 1fr;gap:16px;padding:22px 0;border-bottom:1px solid var(--line)}
+.why b{font-size:30px;font-weight:800;color:var(--navy2);line-height:1}.why h3{font-size:19px;margin-bottom:4px}.why p{font-size:15px;color:var(--muted)}
+.co{display:grid;grid-template-columns:1fr 1fr;gap:30px}.tbl{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.tbl div{display:flex;justify-content:space-between;gap:16px;padding:15px 22px;border-bottom:1px solid var(--line);font-size:15px}.tbl div:last-child{border:0}
+.tbl span{color:var(--muted)}.tbl b{color:var(--ink);text-align:right}
+.off{display:grid;gap:14px}.off div{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:10px;padding:20px 22px}
+.off small{font-weight:800;font-size:12px;letter-spacing:.1em;color:var(--navy2);text-transform:uppercase}.off h3{font-size:19px;margin:4px 0}
+.ct{display:grid;grid-template-columns:1fr 1.1fr;gap:36px}.crow{padding:16px 0;border-bottom:1px solid var(--line)}.crow small{display:block;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.crow a{font-weight:800;color:var(--navy);font-size:20px}.crow b{color:var(--ink)}
+.map{border:1px solid var(--line);border-radius:12px;overflow:hidden;min-height:400px}.map iframe{width:100%;height:100%;min-height:400px;border:0}
+footer{background:var(--navy);color:#c9d3ea;padding:56px 0 26px;font-size:14px}.ft{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.15)}
+.ft img{height:110px;background:#fff;border-radius:8px;padding:8px;margin-bottom:12px}.ft a{display:block;padding:3px 0;color:#fff}.ft h4{color:var(--gold);font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:10px}
+.fb{padding-top:20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:13px}
+.ph{background:var(--soft);border-bottom:1px solid var(--line);padding:64px 0}.ph .crumb{font-size:13px;color:var(--muted);margin-bottom:10px}.ph h1{font-size:clamp(36px,5vw,56px);font-weight:800}.ph p{max-width:620px;margin-top:10px}
+.feat{display:grid;grid-template-columns:.8fr 1.2fr;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
+.feat .docw{background:var(--soft);display:flex;align-items:center;justify-content:center;padding:34px}
+.doc{width:240px;aspect-ratio:1/1.3;background:#fffdf6;border:2px solid var(--gold);outline:1px solid rgba(211,166,43,.5);outline-offset:-7px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:22px 14px;text-align:center;color:var(--navy);box-shadow:0 20px 40px -24px rgba(0,0,0,.35)}
+.doc small{font-size:8px;letter-spacing:.2em;font-weight:800;color:var(--gold)}.doc strong{font-size:13px;letter-spacing:.05em}.doc em{font-style:normal;font-size:19px;font-weight:800;color:var(--ink)}.doc i{font-style:normal;font-size:10px;color:var(--muted)}
+.seal{width:52px;height:52px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f3d77a,#c9971b 70%);display:grid;place-items:center;color:#fff}.seal svg{width:24px;height:24px}
+.feat .fb2{padding:36px}.feat h3{font-size:26px;margin:6px 0 10px}.ok{display:inline-block;margin-top:18px;background:#e3f4e7;color:#1c6b34;font-weight:800;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px;border-radius:4px}
+.list{margin-top:26px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.list>div{display:grid;grid-template-columns:54px 1fr auto;gap:18px;align-items:center;padding:18px 22px;border-bottom:1px solid var(--line)}.list>div:last-child{border:0}
+.list .ic{margin:0;width:46px;height:46px}.list h4{font-size:17px}.list p{font-size:14px;color:var(--muted)}
+.tag{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:var(--soft);color:var(--muted);padding:5px 10px;border-radius:4px;white-space:nowrap}
+.creds{display:grid;grid-template-columns:repeat(2,1fr);gap:0 40px;margin-top:20px}
+.creds>div{display:grid;grid-template-columns:70px 1fr;gap:16px;align-items:center;padding:18px 0;border-bottom:1px solid var(--line)}
+.badge{width:70px;height:54px;border-radius:6px;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-weight:800;font-size:12.5px}
+.creds h4{font-size:16px}.creds p{font-size:13.5px;color:var(--muted)}
+.tm{display:grid;gap:20px}.tm article{display:grid;grid-template-columns:200px 1fr;gap:34px;align-items:center;border:1px solid var(--line);border-radius:14px;padding:26px;background:#fff;transition:.3s}
+.tm article:hover{border-color:var(--navy);box-shadow:0 24px 50px -34px rgba(11,18,32,.45)}
+.av{width:200px;height:200px;border-radius:50%;background:linear-gradient(160deg,var(--navy2),var(--navy));color:var(--gold);display:grid;place-items:center;font-size:58px;font-weight:800;border:6px solid var(--gold-soft)}
+.tm h3{font-size:26px}.tm .role{color:var(--navy2);font-weight:800;margin:2px 0 10px}.tm .lnk{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-weight:800;color:var(--navy)}.tm .lnk svg{width:18px;height:18px}
+.note{margin-top:22px;font-size:13px;color:var(--muted)}
+.rv{opacity:0;transform:translateY(20px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+@media(max-width:960px){.hero .w,.sh,.co,.ct,.feat{grid-template-columns:1fr}.svc,.cols3{grid-template-columns:1fr}.svc article{border-right:0;border-bottom:1px solid var(--line)}.why,.creds{grid-template-columns:1fr}
+nav{display:none}.burger{display:block}header.open nav{display:flex;flex-direction:column;position:absolute;left:0;right:0;top:100%;background:#fff;padding:12px;border-bottom:1px solid var(--line)}.tm article{grid-template-columns:1fr;text-align:center}.av{margin:auto;width:150px;height:150px;font-size:44px}}
+@media(max-width:560px){.w{padding:0 18px}.sec{padding:64px 0}.hero{padding:56px 0}}
+@media(max-width:640px){.hd>.btn{display:none}}
+
+</style>
+</head>
+<body>
+<div class="util"><div class="w"><span>Offices in the UK, Dubai and India</span><span>Call us: <a href="tel:+441908983224">01908 983 224</a></span></div></div>
+<header id="nav"><div class="w hd">
+  <a href="index.html" class="brand"><img src="assets/logo-emblem.png" alt="" width="48" height="46"><span>Apple<b>Tree</b></span></a>
+  <nav><a href="index.html#services">Services</a>
+      <a href="index.html#clients">Clients</a>
+      <a href="index.html#why">Why Us</a>
+      <a href="certificates.html">Certificates</a>
+      <a href="team.html">Team</a>
+      <a href="index.html#contact">Contact</a></nav>
+  <a href="index.html#contact" class="btn btn-p" style="padding:10px 18px">Get in touch</a>
+  <button class="burger" id="burger" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="#0b1220" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></header>
+<section class="hero"><div class="w">
+  <div class="rv"><span class="kick">UK headquartered consultancy</span><h1>Engineering and AI consultancy for <span>energy &amp; industry.</span></h1><p>AppleTree brings engineering expertise and AI tools together for energy and industrial clients. We also help clients find the right people through our partner members, and buy the right materials and equipment through procurement support.</p>
+  <div class="cta"><a class="btn btn-p" href="#services">Our services <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="btn btn-o" href="#contact">Talk to our team</a></div></div>
+  <aside class="idcard rv"><div class="lg"><img src="assets/logo-full.png" alt="AppleTree Engineering and Consulting"></div>
+  <dl><div><dt>Head office</dt><dd>Milton Keynes, UK</dd></div><div><dt>Branch offices</dt><dd>Dubai and India</dd></div><div><dt>Company number</dt><dd>17577242</dd></div></dl></aside>
+</div></section>
+<section class="logos"><div class="w"><p>Partners and clients</p><div class="row"><span>Partner logo</span><span>Partner logo</span><span>Partner logo</span><span>Partner logo</span><span>Partner logo</span></div></div></section>
+<section class="sec" id="services"><div class="w">
+  <div class="sh rv"><div><span class="kick">What we do</span><h2>Three services, one partner.</h2></div><p>Engineering and AI consultancy at the core, with recruitment and procurement support to help clients deliver.</p></div>
+  <div class="svc"><article class="rv"><span class="no">01</span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></div><h3>Engineering and AI consultancy</h3><p>Engineering consultancy for energy and industrial clients, supported by AI tools for analysis, reporting and faster decisions. Includes project management (PMO) support.</p><div class="tags"><span>Engineering advice</span><span>AI-supported analysis</span><span>PMO</span><span>Cost-benefit studies</span></div></article><article class="rv"><span class="no">02</span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M21.5 20a6.5 6.5 0 0 0-4-6"/></svg></div><h3>Recruitment consultancy</h3><p>We help clients find skilled engineers and specialists through our network of partner members.</p><div class="tags"><span>Engineers</span><span>Specialists</span><span>Partner members</span></div></article><article class="rv"><span class="no">03</span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg></div><h3>Procurement</h3><p>Help sourcing and buying materials, equipment and services for projects, and coordinating with suppliers.</p><div class="tags"><span>Sourcing</span><span>Suppliers</span><span>Coordination</span></div></article></div><div class="sector rv"><span class="ic" style="margin:0;width:40px;height:40px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>All three services are focused on clients in the energy and industrial sectors.</div>
+</div></section>
+<section class="sec alt" id="clients"><div class="w"><div class="sh rv"><div><span class="kick">Who we work with</span><h2>Clients in energy and industry.</h2></div><p>Our focus is the energy sector first, alongside the wider industrial sector.</p></div><div class="cols3"><div class="rv"><small>Energy</small><h3>Operating companies</h3><p>Energy sector operating companies and national network operators.</p></div><div class="rv"><small>Consulting</small><h3>Engineering consultancies</h3><p>Consulting organisations that need additional engineering and project support.</p></div><div class="rv"><small>Industry</small><h3>Industrial companies</h3><p>Companies across the wider industrial sector.</p></div></div></div></section>
+<section class="sec" id="why"><div class="w"><div class="sh rv"><div><span class="kick">Why AppleTree</span><h2>How we aim to work.</h2></div><p>Five commitments that shape every engagement.</p></div><div class="why"><div class="rv"><b>01</b><div><h3>Costs weighed first</h3><p>Practical solutions are recommended only after a cost-benefit analysis.</p></div></div><div class="rv"><b>02</b><div><h3>Shaped to the client</h3><p>Each solution is tailored to the client's needs rather than taken from a template.</p></div></div><div class="rv"><b>03</b><div><h3>Quality at a sensible cost</h3><p>A cost-effective approach that does not compromise on quality.</p></div></div><div class="rv"><b>04</b><div><h3>Experienced people</h3><p>Resources with in-depth knowledge of what clients require.</p></div></div><div class="rv"><b>05</b><div><h3>International reach</h3><p>Offices in the UK, Dubai and India.</p></div></div></div></div></section>
+<section class="sec alt" id="company"><div class="w"><div class="sh rv"><div><span class="kick">Company</span><h2>Company and offices.</h2></div><p>AppleTree is registered in England and Wales.</p></div>
+  <div class="co"><div class="tbl rv"><div><span>Company number</span><b>17577242</b></div><div><span>Registered in</span><b>England and Wales</b></div><div><span>Incorporated</span><b>11 November 2026</b></div><div><span>Business</span><b>Engineering, AI, recruitment and procurement consultancy</b></div><div><span>Registered office</span><b>3 Cochran Close, Crownhill, Milton Keynes, England, MK8 0AJ</b></div></div><div class="off rv"><div><small>Head office</small><h3>Milton Keynes, United Kingdom</h3><p>3 Cochran Close, Crownhill, Milton Keynes, England, MK8 0AJ</p></div><div><small>Branch office</small><h3>Dubai, United Arab Emirates</h3><p>Supporting clients in the Middle East.</p></div><div><small>Office</small><h3>India</h3><p>Supporting clients and partners in India.</p></div></div></div></div></section>
+<section class="sec" id="contact"><div class="w ct"><div class="rv"><span class="kick">Contact</span><h2 style="font-size:clamp(30px,3.6vw,44px);font-weight:800;margin-bottom:12px">Let's discuss your project.</h2><p>For enquiries about engineering, AI, recruitment or procurement support, please call or write to us.</p>
+  <div class="crow"><small>Telephone</small><a href="tel:+441908983224">01908 983 224</a></div><div class="crow"><small>Email</small><b>To be added once the company domain is confirmed</b></div><div class="crow"><small>Registered office</small><b>3 Cochran Close, Crownhill, Milton Keynes, England, MK8 0AJ</b></div></div>
+  <div class="map rv"><iframe title="AppleTree office location" loading="lazy" src="https://maps.google.com/maps?q=3%20Cochran%20Close%2C%20Crownhill%2C%20Milton%20Keynes%20MK8%200AJ&amp;z=15&amp;output=embed"></iframe></div></div></section>
+<footer><div class="w"><div class="ft">
+  <div><img src="assets/logo-full.png" alt="AppleTree Engineering and Consulting"><p>Engineering, AI, recruitment and procurement consultancy<br>for the energy and industrial sectors.</p></div>
+  <div><h4>Site</h4><a href="index.html#services">Services</a><a href="certificates.html">Certificates</a><a href="team.html">Team</a><a href="index.html#contact">Contact</a></div>
+  <div><h4>Contact</h4><a href="tel:+441908983224">01908 983 224</a><span>3 Cochran Close, Crownhill<br>Milton Keynes, MK8 0AJ</span></div>
+</div><div class="fb"><span>&copy; 2026 AppleTree. Registered in England and Wales, company number 17577242.</span><span>Registered office: 3 Cochran Close, Crownhill, Milton Keynes, England, MK8 0AJ</span></div></div></footer>
+<script>
+(function(){var b=document.getElementById('burger'),n=document.getElementById('nav');if(b)b.addEventListener('click',function(){n.classList.toggle('open')});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el,i){el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)});})();
+</script>
+</body></html>

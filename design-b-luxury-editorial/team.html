@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our team | AppleTree</title>
+<meta name="description" content="AppleTree offers engineering and AI consultancy, recruitment consultancy through partner members, and procurement support for energy and industrial clients. Offices in the UK, Dubai and India.">
+<link rel="icon" type="image/png" href="assets/logo-emblem.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#f7f4ee;--ivory2:#efe9df;--ink:#111111;--text:#3d3a35;--muted:#7b756b;--line:#ddd5c7;--gold:#b48a2c;--navy:#14285a;--max:1280px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}[id]{scroll-margin-top:90px}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--ivory);color:var(--text);line-height:1.75;font-size:16.5px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}img,svg{display:block;max-width:100%}.w{max-width:var(--max);margin:0 auto;padding:0 40px}
+h1,h2,h3,h4{font-family:"Cormorant Garamond",Georgia,serif;color:var(--ink);font-weight:600;line-height:1.02;letter-spacing:-.01em}
+.eye{font-size:11.5px;font-weight:700;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+.hair{height:1px;background:var(--line)}
+.btn{display:inline-flex;align-items:center;gap:12px;font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;padding:18px 30px;border:1px solid var(--ink);transition:.35s}
+.btn svg{width:16px;height:16px;transition:.35s}.btn:hover svg{transform:translateX(5px)}.bp{background:var(--ink);color:var(--ivory)}.bp:hover{background:var(--gold);border-color:var(--gold)}.bo:hover{background:var(--ink);color:var(--ivory)}
+.ulink{position:relative;font-weight:700}.ulink::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:1px;background:currentColor;transform-origin:right;transition:transform .4s}.ulink:hover::after{transform:scaleX(0)}
+header{position:fixed;top:0;left:0;right:0;z-index:50;transition:.4s;background:rgba(247,244,238,.96);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line)}header.scrolled{background:rgba(247,244,238,.94);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line)}
+.hd{display:flex;align-items:center;gap:30px;height:84px}
+.brand{display:flex;align-items:center;gap:12px;font-family:"Cormorant Garamond",serif;font-weight:700;font-size:28px;color:var(--ink)}.brand img{height:44px}
+header nav{display:flex;gap:30px;margin-left:auto}header nav a{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);position:relative;padding:6px 0}
+header nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--gold);transform:scaleX(0);transition:.35s}header nav a:hover::after,header nav a.on::after{transform:none}
+.burger{display:none;margin-left:auto;width:44px;height:44px;border:0;background:none;flex-direction:column;gap:6px;justify-content:center;align-items:flex-end;cursor:pointer}
+.burger span{width:26px;height:1.5px;background:var(--ink);transition:.3s}.burger span:nth-child(2){width:18px}
+header.open .burger span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}header.open .burger span:nth-child(2){opacity:0}header.open .burger span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+.hero{min-height:100vh;display:grid;grid-template-columns:1.25fr .75fr;align-items:end;padding:150px 0 70px;position:relative}
+.hero .copy{padding-left:max(40px,calc((100vw - var(--max))/2 + 40px));padding-right:40px}
+.hero h1{font-size:clamp(54px,8.2vw,132px);font-weight:600;letter-spacing:-.025em;margin:26px 0 30px}.hero h1 i{color:var(--gold);font-weight:500}
+.hero .lead{max-width:540px;font-size:17.5px}.cta{display:flex;gap:16px;flex-wrap:wrap;margin-top:40px}
+.hero .side{align-self:stretch;background:var(--ink);color:#bdb6aa;display:flex;flex-direction:column;justify-content:space-between;padding:46px 40px;margin-top:-66px}
+.hero .side .mono{display:grid;place-items:center;margin:auto 0}.hero .side img{width:min(240px,70%);margin:0 auto;filter:drop-shadow(0 20px 40px rgba(0,0,0,.5));animation:float 8s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-12px)}}
+.hero .side dl div{display:flex;justify-content:space-between;padding:14px 0;border-top:1px solid rgba(255,255,255,.12);font-size:13px}.hero .side dt{letter-spacing:.2em;text-transform:uppercase;font-size:10.5px}.hero .side dd{color:#f7f4ee;font-family:"Cormorant Garamond",serif;font-size:20px}
+.marq{border-block:1px solid var(--line);overflow:hidden;padding:22px 0}.tr{display:flex;gap:60px;width:max-content;animation:mq 50s linear infinite;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:28px;color:var(--ink)}
+.tr span{display:flex;align-items:center;gap:60px}.tr span::after{content:"";width:8px;height:8px;border:1px solid var(--gold);transform:rotate(45deg)}@keyframes mq{to{transform:translateX(-50%)}}
+.sec{padding:130px 0}.sh{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:end;margin-bottom:70px}.sh h2{font-size:clamp(42px,5.6vw,84px)}.sh h2 i{color:var(--gold);font-weight:500}.sh p{max-width:460px}
+.srv{border-top:1px solid var(--ink)}.srow{display:grid;grid-template-columns:90px 1.1fr 1.2fr 50px;gap:40px;align-items:start;padding:42px 0;border-bottom:1px solid var(--line);transition:padding .4s,background .4s;cursor:default}
+.srow:hover{padding-left:20px;padding-right:20px;background:var(--ivory2)}.srow .n{font-family:"Cormorant Garamond",serif;font-size:40px;color:var(--gold);line-height:1}
+.srow h3{font-size:clamp(30px,3.2vw,44px)}.srow p{font-size:15.5px}.srow .t{font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-top:14px}
+.srow .ar{width:44px;height:44px;border:1px solid var(--ink);border-radius:50%;display:grid;place-items:center;transition:.35s}.srow .ar svg{width:16px;height:16px}.srow:hover .ar{background:var(--ink);color:var(--ivory);transform:rotate(-45deg)}
+.sectorline{margin-top:30px;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:24px;color:var(--ink)}
+.dark{background:var(--ink);color:#bdb6aa}.dark h2,.dark h3{color:#f7f4ee}.dark .hair{background:rgba(255,255,255,.14)}
+.cl3{display:grid;grid-template-columns:repeat(3,1fr);gap:0}.cl3 div{padding:10px 40px 10px 0}.cl3 div+div{padding-left:40px;border-left:1px solid rgba(255,255,255,.14)}.cl3 h3{font-size:34px;margin:14px 0 12px}
+.why{display:grid;grid-template-columns:1fr 1fr;gap:0 80px}.why div{padding:30px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:70px 1fr;gap:10px}
+.why b{font-family:"Cormorant Garamond",serif;font-size:30px;color:var(--gold);font-weight:500;line-height:1}.why h3{font-size:28px;margin-bottom:6px}
+.off3{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}.off{border-top:2px solid var(--ink);padding-top:26px}.off .big{font-family:"Cormorant Garamond",serif;font-size:72px;line-height:1;color:var(--ink)}
+.off small{display:block;font-size:11px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin:14px 0 6px}.off h3{font-size:26px;margin-bottom:6px}
+.reg{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;margin-top:60px;padding:28px 0;border-block:1px solid var(--line)}.reg div small{display:block;font-size:10.5px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}.reg div b{font-family:"Cormorant Garamond",serif;font-size:24px;color:var(--ink);font-weight:600}
+.ct{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}.ct h2{font-size:clamp(46px,6vw,92px)}.ct h2 i{color:var(--gold)}
+.crow{padding:22px 0;border-bottom:1px solid var(--line)}.crow small{display:block;font-size:10.5px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}.crow a{font-family:"Cormorant Garamond",serif;font-size:36px;color:var(--ink)}.crow b{font-weight:600;color:var(--ink)}
+.map{min-height:460px;filter:grayscale(1) contrast(1.05);border:1px solid var(--line)}.map iframe{width:100%;height:100%;min-height:460px;border:0}
+footer{background:var(--ink);color:#8f887d;padding:80px 0 30px}.fbig{font-family:"Cormorant Garamond",serif;font-size:clamp(70px,14vw,220px);line-height:.85;color:#f7f4ee;letter-spacing:-.02em}.fbig i{color:var(--gold)}
+.ft{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;margin-top:60px;padding-top:30px;border-top:1px solid rgba(255,255,255,.12)}.ft h4{font-family:Manrope,sans-serif;font-size:10.5px;font-weight:700;letter-spacing:.26em;color:var(--gold);margin-bottom:14px}
+.ft a{display:block;color:#e8e2d6;padding:3px 0;font-size:14px}.ft a:hover{color:var(--gold)}.ft img{height:96px;background:var(--ivory);padding:8px}.fb{margin-top:40px;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.ph-hero{padding:180px 0 80px;border-bottom:1px solid var(--line)}.ph-hero h1{font-size:clamp(60px,10vw,160px);margin:18px 0}.ph-hero h1 i{color:var(--gold)}.ph-hero p{max-width:600px;font-size:17.5px}
+.crumb{font-size:11px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--muted)}.crumb a{color:var(--ink)}
+.incl{display:grid;grid-template-columns:1fr 1fr;gap:0;background:var(--ink);color:#bdb6aa}.incl .l{display:grid;place-items:center;padding:70px 40px;border-right:1px solid rgba(255,255,255,.1)}
+.doc{width:270px;aspect-ratio:1/1.36;background:var(--ivory);padding:12px;box-shadow:0 50px 80px -30px rgba(0,0,0,.7);transform:rotate(-2.5deg);transition:transform .6s}.incl:hover .doc{transform:rotate(0)}
+.doc-in{height:100%;border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:-6px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;padding:26px 16px;color:var(--ink)}
+.doc-in small{font-size:8px;letter-spacing:.3em;font-weight:700;color:var(--gold)}.doc-in strong{font-family:"Cormorant Garamond",serif;font-size:18px;font-weight:700;letter-spacing:.06em}.doc-in em{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:30px}.doc-in i{font-style:normal;font-size:10px;color:var(--muted);letter-spacing:.1em}
+.seal{width:58px;height:58px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold)}.seal svg{width:24px;height:24px}
+.incl .r{padding:70px 60px}.incl h3{color:#f7f4ee;font-size:clamp(36px,4vw,56px);margin:18px 0}.incl dl div{display:flex;justify-content:space-between;padding:14px 0;border-top:1px solid rgba(255,255,255,.12);font-size:14px}.incl dd{color:#f7f4ee;font-weight:600}
+.okb{display:inline-block;margin-top:24px;font-size:11px;font-weight:700;letter-spacing:.24em;color:#9fd8ae;border:1px solid #9fd8ae;padding:7px 14px}
+.smp{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:0;border-bottom:1px solid var(--line)}.smp div{padding:40px 36px 40px 0}.smp div+div{padding-left:36px;border-left:1px solid var(--line)}
+.smp h4{font-size:30px;margin:12px 0 10px}.smp .tg{font-size:10.5px;font-weight:700;letter-spacing:.24em;color:var(--muted);text-transform:uppercase}
+.credl{border-top:1px solid var(--ink)}.credl div{display:grid;grid-template-columns:120px 1fr 1fr 110px;gap:30px;align-items:center;padding:26px 0;border-bottom:1px solid var(--line);transition:.35s}
+.credl div:hover{padding-left:16px;background:var(--ivory2)}.credl .b{font-family:"Cormorant Garamond",serif;font-size:28px;color:var(--gold);font-weight:600}.credl h4{font-size:26px}.credl span{font-size:14px}.credl .y{text-align:right;font-size:11px;font-weight:700;letter-spacing:.2em;color:var(--muted)}
+.tgrp+.tgrp{margin-top:110px}.tgl{display:flex;align-items:baseline;gap:20px;margin-bottom:40px}.tgl h2{font-size:clamp(40px,5vw,70px)}.tgl h2 i{color:var(--gold)}
+.tm2{display:grid;grid-template-columns:1fr 1fr;gap:40px}.port{position:relative}.port .pic{aspect-ratio:4/4.4;background:var(--ink);display:grid;place-items:center;overflow:hidden;position:relative}
+.port .pic b{font-family:"Cormorant Garamond",serif;font-size:clamp(90px,10vw,150px);color:var(--ivory);font-weight:500;transition:transform .8s}.port:hover .pic b{transform:scale(1.08)}
+.port .pic::before{content:"";position:absolute;inset:16px;border:1px solid rgba(180,138,44,.5)}.port .pic small{position:absolute;bottom:26px;font-size:10px;letter-spacing:.3em;color:#8f887d;font-weight:700}
+.port h3{font-size:38px;margin:24px 0 4px}.port .role{font-size:11.5px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.port .tg{margin-top:12px;font-size:12px;color:var(--muted);letter-spacing:.06em}.port .ulink{display:inline-flex;gap:8px;align-items:center;margin-top:14px;font-size:13px;color:var(--ink)}.port .ulink svg{width:15px;height:15px}
+.fnote{margin-top:30px;font-size:13px;color:var(--muted);font-style:italic}
+.rv{opacity:0;transform:translateY(30px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+@media(max-width:1080px){header nav{display:none}.burger{display:flex}header.open{background:var(--ivory)}header.open nav{display:flex;flex-direction:column;gap:0;position:absolute;left:0;right:0;top:84px;background:var(--ivory);padding:10px 40px 26px;border-bottom:1px solid var(--line)}header.open nav a{padding:14px 0;font-size:13px}
+.hero{grid-template-columns:1fr;min-height:auto;padding-bottom:0}.hero .copy{padding:0 40px}.hero .side{margin:60px 0 0;padding:40px}.sh,.ct,.incl{grid-template-columns:1fr;gap:24px}.srow{grid-template-columns:60px 1fr;gap:18px}.srow p,.srow .ar{grid-column:2}
+.cl3,.off3,.smp{grid-template-columns:1fr;gap:30px}.cl3 div+div,.smp div+div{border-left:0;padding-left:0;border-top:1px solid rgba(255,255,255,.14);padding-top:30px}.smp div+div{border-top-color:var(--line)}.why{grid-template-columns:1fr}.tm2{grid-template-columns:1fr 1fr;gap:24px}.incl .l{border-right:0}.credl div{grid-template-columns:90px 1fr;gap:6px 20px}.credl .y{text-align:left}}
+@media(max-width:640px){.incl .l{padding:40px 16px}.doc{width:100%;max-width:270px}.w,.hero .copy{padding:0 20px}.sec{padding:84px 0}.tm2{grid-template-columns:1fr}.incl .r{padding:40px 24px}.hero .side{padding:30px 24px}.crow a{font-size:28px}.srow:hover{padding-left:0;padding-right:0}}
+</style>
+</head>
+<body>
+<header class="scrolled-watch scrolled"><div class="w hd">
+<a href="index.html" class="brand"><img src="assets/logo-emblem.png" alt="" width="46" height="44">AppleTree</a>
+<nav aria-label="Main"><a href="index.html#services">Services</a><a href="index.html#clients">Clients</a><a href="index.html#why">Why Us</a><a href="index.html#offices">Offices</a><a href="certificates.html">Certificates</a><a href="team.html" class="on" aria-current="page">Team</a><a href="index.html#contact">Contact</a></nav><button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button></div></header>
+<section class="ph-hero"><div class="w"><div class="crumb"><a href="index.html">Home</a> &nbsp;/&nbsp; Team</div><h1>The people <i>behind AppleTree.</i></h1><p>Our core team and extended domain experts who support our clients.</p></div></section>
+<section class="sec" style="padding-top:90px"><div class="w"><div class="tgrp"><div class="tgl rv"><span class="eye">01</span><h2>Core <i>team.</i></h2></div><div class="tm2"><article class="port rv"><div class="pic"><b>AM</b><small>PORTRAIT TO BE ADDED</small></div><h3>Ashim Mishra</h3><p class="role">Founder and Project Management Lead</p><p>Founder of AppleTree and a lifetime member of the Project Management Institute (PMI), leading project delivery for our clients.</p><p class="tg">Founder &middot; PMI Lifetime Member &middot; Project management</p></article><article class="port rv"><div class="pic"><b>R</b><small>PORTRAIT TO BE ADDED</small></div><h3>Ramveer</h3><p class="role">Director and Partner, Procurement</p><p>Joining AppleTree as second Director and partner, leading procurement and the expansion of his business activities into the UK.</p><p class="tg">Leadership &middot; Procurement &middot; Partnerships</p></article></div></div>
+<div class="tgrp"><div class="tgl rv"><span class="eye">02</span><h2>Domain <i>experts.</i></h2></div><div class="tm2"><article class="port rv"><div class="pic"><b>GC</b><small>PORTRAIT TO BE ADDED</small></div><h3>Gourav Chourasia</h3><p class="role">Domain Expert, Recruitment</p><p>Part of our extended team of domain experts, supporting recruitment. Founder of Solire Consulting Group and an IIM Kozhikode alumnus.</p><p class="tg">Domain expert &middot; Recruitment &middot; IIM-K</p><a class="ulink" href="https://www.linkedin.com/in/gourav-chourasia/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg> LinkedIn profile</a></article><article class="port rv"><div class="pic"><b>HS</b><small>PORTRAIT TO BE ADDED</small></div><h3>Hemant Sawant</h3><p class="role">Domain Expert, AI and Technology</p><p>Part of our extended team of domain experts. Co-founder and CEO of Upquarx Technology, with 25+ years in technology leadership and programme delivery.</p><p class="tg">Domain expert &middot; AI &middot; PRINCE2</p><a class="ulink" href="https://www.linkedin.com/in/sawanthemant/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg> LinkedIn profile</a></article></div></div></div></section><footer><div class="w"><div class="fbig">Let's build<br><i>together.</i></div>
+<div class="ft"><div><img src="assets/logo-full.png" alt="AppleTree Engineering and Consulting"></div>
+<div><h4>EXPLORE</h4><a href="index.html#services">Services</a><a href="certificates.html">Certificates</a><a href="team.html">Team</a></div>
+<div><h4>OFFICES</h4><span>United Kingdom &middot; Dubai &middot; India</span></div>
+<div><h4>CONTACT</h4><a href="tel:+441908983224">01908 983 224</a><a href="index.html#contact">Milton Keynes, UK</a></div></div>
+<div class="fb"><span>&copy; 2026 AppleTree. Registered in England and Wales, company no. 17577242.</span><span>3 Cochran Close, Crownhill, Milton Keynes, England, MK8 0AJ</span></div></div></footer>
+<script>
+(function(){var h=document.querySelector('header'),b=document.getElementById('burger');if(b)b.addEventListener('click',function(){h.classList.toggle('open');b.setAttribute('aria-expanded',h.classList.contains('open'))});
+document.querySelectorAll('header nav a').forEach(function(a){a.addEventListener('click',function(){h.classList.remove('open')})});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
+document.querySelectorAll('.rv').forEach(function(el,i){el.style.transitionDelay=(i%4)*80+'ms';io.observe(el)});
+document.querySelectorAll('[data-tabs]').forEach(function(t){var bs=t.querySelectorAll('[data-tab]'),ps=t.querySelectorAll('[data-panel]');bs.forEach(function(x){x.addEventListener('click',function(){bs.forEach(function(y){y.classList.toggle('on',y===x);y.setAttribute('aria-selected',y===x)});ps.forEach(function(p){p.hidden=p.dataset.panel!==x.dataset.tab})})})});
+var s=document.querySelector('.scrolled-watch');if(s)addEventListener('scroll',function(){s.classList.toggle('scrolled',scrollY>30)},{passive:true});})();
+</script></body></html>
